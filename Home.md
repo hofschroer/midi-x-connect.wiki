@@ -12,5 +12,8 @@ Software reviews
 
 Hardware reviews for test hardware
 Arturia [MINILAB3]: A Master keyboard with two octaves of small keys, some pads and some faders
+
 Behringer [UMC22]: USB Soundcard with pre-amplifyer for MIC/LINE and Instrument and balanced output
+
 Berhinger [Xenyx202USB]: USB Soundcard with pre-amplifyer for MIC and RCA input/output
+
