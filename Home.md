@@ -8,10 +8,12 @@ Own project on this GitLab account:
 [midi-x-connect] A cross connect cable to connect two midi hosts
 
 Software reviews
+
 [jambox] A raspberry Pi Image that provides some 
 
-Hardware reviews for test hardware
-Arturia [MINILAB3]: A Master keyboard with two octaves of small keys, some pads and some faders
+Hardware reviews for test hardware:
+
+Arturia [MINILAB3](MINILAB3): A Master keyboard with two octaves of small keys, some pads and some faders
 
 Behringer [UMC22]: USB Soundcard with pre-amplifyer for MIC/LINE and Instrument and balanced output
 
